@@ -77,4 +77,5 @@ The Power BI dashboard visualizes:
    git clone https://github.com/NisargaCode/customer-shopping-analytics.git
 
 
-<img width="1290" height="721" alt="image" src="https://github.com/user-attachments/assets/737af345-e332-4c3f-b4e3-156a2788d9c7" />
+<img width="1296" height="723" alt="image" src="https://github.com/user-attachments/assets/cd95f1d7-2df2-4d21-bdca-f6567f4b9d12" />
+
